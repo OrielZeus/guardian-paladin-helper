@@ -1,0 +1,12 @@
+<Bindings>
+    <Binding name="GPH_TOGGLE" header="GPH_HEADER">
+        if GPH and GPH.UI and GPH.UI.Toggle then
+            GPH.UI.Toggle()
+        end
+    </Binding>
+    <Binding name="GPH_TOGGLE_TALENTS" header="GPH_HEADER">
+        if GPH and GPH.UI and GPH.UI.ToggleTalentGuide then
+            GPH.UI.ToggleTalentGuide()
+        end
+    </Binding>
+</Bindings>

@@ -1,0 +1,15 @@
+## Interface: 30300
+## Title: Guardian Paladin Helper
+## Notes: Protection Paladin rotation helper for WotLK 3.3.5.
+## Notes-esES: Asistente de rotacion para Paladin Proteccion en WotLK 3.3.5.
+## Author: Elmer Orihuela
+## Version: 1.0000
+## SavedVariables: GuardianPaladinHelperDB
+
+Locale.lua
+Bindings.xml
+Spells.lua
+Rotation.lua
+Talents.lua
+UI.lua
+Core.lua
